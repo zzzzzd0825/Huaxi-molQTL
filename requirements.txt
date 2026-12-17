@@ -1,0 +1,17 @@
+numpy
+pandas
+scipy
+statsmodels
+pysam
+torch
+tensorqtl==1.0.10
+scikit-learn
+biopython
+matplotlib
+openpyxl
+pillow
+pymupdf
+python-dotenv
+grpcio
+# Optional (required for 07_alphagenome2/ sequence predictions):
+# alphagenome==2.0.0
